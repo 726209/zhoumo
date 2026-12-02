@@ -57,7 +57,16 @@
       "height": 2781,
       "processing": "Byte-for-byte copy; original framing preserved",
       "content_note": "Portrait screenshot of cello playing with original social-video interface retained"
+    },
+    {
+      "file": "marin-concert-listing.jpg",
+      "type": "supplied_photo",
+      "source_reference": "20261202.jpg",
+      "width": 1280,
+      "height": 1599,
+      "processing": "Original file copied byte for byte. CSS frames the gallery thumbnail.",
+      "content_note": "Concert listing with a conductor and string ensemble onstage"
     }
   ],
-  "editorial_note": "The hero photo and performance excerpt show a string quartet. The gallery uses three distinct supplied views: a cello close-up, a voice-and-strings performance, and a curtain call. The cello screenshot is framed with CSS to hide interface elements; its stored file is unchanged. Similar quartet photos and repetitive extracted stills are excluded. No synthetic performance imagery is included."
+  "editorial_note": "The hero photo and performance excerpt show a string quartet. The gallery includes a cello close-up, a voice-and-strings performance, a Marin concert listing, and a curtain call. CSS frames the cello screenshot to hide interface elements and isolates the stage photo in the concert listing thumbnail. The gallery lightbox shows the complete concert listing. Similar quartet photos and repetitive extracted stills are excluded. No synthetic performance imagery is included."
 }
